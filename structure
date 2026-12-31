@@ -1,0 +1,48 @@
+
+oled-multiscale-modelling/
+│
+├── README.md
+├── requirements.txt
+├── LICENSE
+│
+├── molecular_structures/
+│   ├── molecule_builder.py
+│   ├── conformer_generation.py
+│   └── molecular_optimization.py
+│
+├── quantum_chemistry/
+│   ├── ground_state_dft.py
+│   ├── excited_state_tddft.py
+│   ├── frontier_orbitals.py
+│   ├── absorption_spectrum.py
+│   └── emission_properties.py
+│
+├── intermolecular_interactions/
+│   ├── dimer_interaction.py
+│   ├── host_guest_model.py
+│   └── packing_analysis.py
+│
+├── charge_transport/
+│   ├── reorganization_energy.py
+│   └── charge_transfer_rate.py
+│
+├── molecular_dynamics/
+│   ├── oled_molecular_md.py
+│   └── thermal_stability.py
+│
+├── exciton_dynamics/
+│   ├── exciton_energy.py
+│   ├── singlet_triplet_gap.py
+│   └── tADF_analysis.py
+│
+├── device_modelling/
+│   └── device_stack.py
+│
+├── analysis/
+│   ├── spectra_visualization.py
+│   └── orbital_visualization.py
+│
+├── input/
+│   └── molecules/
+│
+└── output/
